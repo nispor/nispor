@@ -1,4 +1,20 @@
 # Changelog
+## [2.0.4] - 2026-12-05
+### Breaking changes
+ - N/A
+
+### New features
+ - route rule: add protocol to RouteRuleConf. (8412e8f)
+ - conf: expose RouteMultipathConf for external callers. (6cc11a2)
+ - conf: support applying route rules. (ffea5c2)
+
+### Bug fixes
+ - test: cover full-width routing-rule tunnel IDs. (57bf7fa)
+ - CI: need to run integration test on non-stable rust. (dfc11be)
+ - vxlan test: Set MAC at creation to avoid udev race. (da7f6db)
+ - lib/route: validate route weight bounds. (003b90c)
+ - lib: run clippy. (8e2a683)
+
 ## [2.0.3] - 2026-08-19
 ### Breaking changes
  - N/A
